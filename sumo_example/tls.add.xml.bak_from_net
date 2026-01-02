@@ -1,0 +1,9 @@
+<additional>
+  <tlLogic id="C" type="static" programID="1" offset="0">
+    <!-- 4 phases: N-S green, yellow, E-W green, yellow -->
+    <phase duration="5" state="GrGr"/>   <!-- N and S green -->
+    <phase duration="2" state="yryr"/>   <!-- N-S yellow -->
+    <phase duration="5" state="rGrG"/>   <!-- E and W green -->
+    <phase duration="2" state="ryry"/>   <!-- E-W yellow -->
+  </tlLogic>
+</additional>

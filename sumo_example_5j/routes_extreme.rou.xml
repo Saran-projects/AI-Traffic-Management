@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+
+    <vType id="car" accel="3.0" decel="6.0" sigma="0.5" length="4.5" maxSpeed="20"/>
+
+    <flow id="f_C_N1_to_N1_C" from="C_N1" to="N1_C" begin="0" end="3600" vehsPerHour="6000" type="car"/>
+    <flow id="f_C_N2_to_N2_C" from="C_N2" to="N2_C" begin="0" end="3600" vehsPerHour="6000" type="car"/>
+    <flow id="f_C_N3_to_N3_C" from="C_N3" to="N3_C" begin="0" end="3600" vehsPerHour="6000" type="car"/>
+    <flow id="f_C_N4_to_N4_C" from="C_N4" to="N4_C" begin="0" end="3600" vehsPerHour="6000" type="car"/>
+    <flow id="f_N1_C_to_C_N1" from="N1_C" to="C_N1" begin="0" end="3600" vehsPerHour="6000" type="car"/>
+    <flow id="f_N2_C_to_C_N2" from="N2_C" to="C_N2" begin="0" end="3600" vehsPerHour="6000" type="car"/>
+    <flow id="f_N3_C_to_C_N3" from="N3_C" to="C_N3" begin="0" end="3600" vehsPerHour="6000" type="car"/>
+    <flow id="f_N4_C_to_C_N4" from="N4_C" to="C_N4" begin="0" end="3600" vehsPerHour="6000" type="car"/>
+    
+    <flow id="f_N1_N2_to_N2_N1" from="N1_N2" to="N2_N1" begin="0" end="3600" vehsPerHour="6000" type="car"/>
+    <flow id="f_N1_N4_to_N4_N1" from="N1_N4" to="N4_N1" begin="0" end="3600" vehsPerHour="6000" type="car"/>
+    <flow id="f_N2_N1_to_N1_N2" from="N2_N1" to="N1_N2" begin="0" end="3600" vehsPerHour="6000" type="car"/>
+    <flow id="f_N3_N4_to_N4_N3" from="N3_N4" to="N4_N3" begin="0" end="3600" vehsPerHour="6000" type="car"/>
+    <flow id="f_N4_N1_to_N1_N4" from="N4_N1" to="N1_N4" begin="0" end="3600" vehsPerHour="6000" type="car"/>
+    <flow id="f_N4_N3_to_N3_N4" from="N4_N3" to="N3_N4" begin="0" end="3600" vehsPerHour="6000" type="car"/>
+    
+</routes>

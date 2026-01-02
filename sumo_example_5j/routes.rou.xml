@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<routes>
+
+    <vType id="car" accel="2.0" decel="4.0" sigma="0.5" length="4.5" maxSpeed="20"/>
+
+    <!-- === Heavy inflow to center === -->
+    <flow id="F_N1_C" from="N1_C" to="C_N1" begin="0" end="3600" probability="0.20" type="car"/>
+    <flow id="F_N2_C" from="N2_C" to="C_N2" begin="0" end="3600" probability="0.20" type="car"/>
+    <flow id="F_N3_C" from="N3_C" to="C_N3" begin="0" end="3600" probability="0.20" type="car"/>
+    <flow id="F_N4_C" from="N4_C" to="C_N4" begin="0" end="3600" probability="0.20" type="car"/>
+
+    <!-- === Heavy outflow from center === -->
+    <flow id="F_C_N1" from="C_N1" to="N1_C" begin="0" end="3600" probability="0.20" type="car"/>
+    <flow id="F_C_N2" from="C_N2" to="N2_C" begin="0" end="3600" probability="0.20" type="car"/>
+    <flow id="F_C_N3" from="C_N3" to="N3_C" begin="0" end="3600" probability="0.20" type="car"/>
+    <flow id="F_C_N4" from="C_N4" to="N4_C" begin="0" end="3600" probability="0.20" type="car"/>
+
+    <!-- === Ring clockwise === -->
+    <flow id="Ring_CW_1" from="N1_N2" to="N2_N3" begin="0" end="3600" probability="0.10" type="car"/>
+    <flow id="Ring_CW_2" from="N2_N3" to="N3_N4" begin="0" end="3600" probability="0.10" type="car"/>
+    <flow id="Ring_CW_3" from="N3_N4" to="N4_N1" begin="0" end="3600" probability="0.10" type="car"/>
+    <flow id="Ring_CW_4" from="N4_N1" to="N1_N2" begin="0" end="3600" probability="0.10" type="car"/>
+
+    <!-- === Ring counter-clockwise === -->
+    <flow id="Ring_CCW_1" from="N1_N4" to="N4_N3" begin="0" end="3600" probability="0.10" type="car"/>
+    <flow id="Ring_CCW_2" from="N4_N3" to="N3_N2" begin="0" end="3600" probability="0.10" type="car"/>
+    <flow id="Ring_CCW_3" from="N3_N2" to="N2_N1" begin="0" end="3600" probability="0.10" type="car"/>
+    <flow id="Ring_CCW_4" from="N2_N1" to="N1_N2" begin="0" end="3600" probability="0.10" type="car"/>
+
+</routes>

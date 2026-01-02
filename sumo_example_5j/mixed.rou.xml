@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+  <vType id="car" accel="3.0" decel="6.0" sigma="0.5" length="4.5" maxSpeed="20"/>
+  <vType id="bus" accel="2.0" decel="3.5" sigma="0.8" length="12.0" maxSpeed="15"/>
+  <vType id="truck" accel="1.5" decel="3.0" sigma="0.8" length="8.0" maxSpeed="12"/>
+
+  <!-- --- High-level connector flows (balanced) --- -->
+  <flow id="f_N1_to_C"  from="N1_C" begin="0"    end="3600" vehsPerHour="600" type="car"/>
+  <flow id="f_N2_to_C"  from="N2_C" begin="0"    end="3600" vehsPerHour="600" type="car"/>
+  <flow id="f_N3_to_C"  from="N3_C" begin="0"    end="3600" vehsPerHour="600" type="car"/>
+  <flow id="f_N4_to_C"  from="N4_C" begin="0"    end="3600" vehsPerHour="600" type="car"/>
+
+  <flow id="f_C_to_N1"  from="C_N1" begin="0"    end="3600" vehsPerHour="500" type="car"/>
+  <flow id="f_C_to_N2"  from="C_N2" begin="0"    end="3600" vehsPerHour="500" type="car"/>
+  <flow id="f_C_to_N3"  from="C_N3" begin="0"    end="3600" vehsPerHour="500" type="car"/>
+  <flow id="f_C_to_N4"  from="C_N4" begin="0"    end="3600" vehsPerHour="500" type="car"/>
+
+  <!-- --- Internal-edge flows (force per-lane spawning) --- -->
+  <!-- N1 internal incoming lanes -->
+  <flow id="f_N1_int_0" from=":N1_0" begin="0" end="3600" vehsPerHour="200" type="car"/>
+  <flow id="f_N1_int_1" from=":N1_1" begin="0" end="3600" vehsPerHour="200" type="car"/>
+  <!-- N2 -->
+  <flow id="f_N2_int_0" from=":N2_0" begin="0" end="3600" vehsPerHour="200" type="car"/>
+  <flow id="f_N2_int_1" from=":N2_1" begin="0" end="3600" vehsPerHour="200" type="car"/>
+  <!-- N3 -->
+  <flow id="f_N3_int_0" from=":N3_0" begin="0" end="3600" vehsPerHour="200" type="car"/>
+  <flow id="f_N3_int_1" from=":N3_1" begin="0" end="3600" vehsPerHour="200" type="car"/>
+  <!-- N4 -->
+  <flow id="f_N4_int_0" from=":N4_0" begin="0" end="3600" vehsPerHour="200" type="car"/>
+  <flow id="f_N4_int_1" from=":N4_1" begin="0" end="3600" vehsPerHour="200" type="car"/>
+  <!-- Center internal lanes (force inbound from each arm) -->
+  <flow id="f_C_int_0" from=":C_0" begin="0" end="3600" vehsPerHour="200" type="car"/>
+  <flow id="f_C_int_1" from=":C_1" begin="0" end="3600" vehsPerHour="200" type="car"/>
+
+  <!-- Some cross flows to add variety -->
+  <flow id="f_N1_N2" from="N1_N2" begin="0" end="3600" vehsPerHour="180" type="car"/>
+  <flow id="f_N2_N3" from="N2_N3" begin="0" end="3600" vehsPerHour="180" type="car"/>
+  <flow id="f_N3_N4" from="N3_N4" begin="0" end="3600" vehsPerHour="180" type="car"/>
+  <flow id="f_N4_N1" from="N4_N1" begin="0" end="3600" vehsPerHour="180" type="car"/>
+
+  <!-- small bus/truck flows -->
+  <flow id="bus_core" from="N1_C" begin="0" end="3600" vehsPerHour="20" type="bus"/>
+  <flow id="truck_core" from="N2_C" begin="0" end="3600" vehsPerHour="15" type="truck"/>
+
+</routes>

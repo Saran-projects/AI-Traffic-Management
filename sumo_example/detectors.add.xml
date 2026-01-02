@@ -1,0 +1,6 @@
+<additional>
+  <laneAreaDetector id="det_N" lane="N2C_0" pos="250" freq="1" file="det_N.out.xml"/>
+  <laneAreaDetector id="det_S" lane="S2C_0" pos="250" freq="1" file="det_S.out.xml"/>
+  <laneAreaDetector id="det_E" lane="E2C_0" pos="250" freq="1" file="det_E.out.xml"/>
+  <laneAreaDetector id="det_W" lane="W2C_0" pos="250" freq="1" file="det_W.out.xml"/>
+</additional>

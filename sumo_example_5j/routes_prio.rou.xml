@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+
+    <vType id="car" accel="3.0" decel="6.0" sigma="0.5" length="4.5" maxSpeed="20"/>
+    <vType id="emergency" accel="3.5" decel="8.0" sigma="0.0" length="4.5" maxSpeed="30" priority="1" color = "red"/>
+
+    <flow id="f_C_N1_to_N1_C" from="C_N1" to="N1_C" begin="0" end="3600" vehsPerHour="1100" type="car"/>
+    <flow id="f_C_N2_to_N2_C" from="C_N2" to="N2_C" begin="0" end="3600" vehsPerHour="1100" type="car"/>
+    <flow id="f_C_N3_to_N3_C" from="C_N3" to="N3_C" begin="0" end="3600" vehsPerHour="1100" type="car"/>
+    <flow id="f_C_N4_to_N4_C" from="C_N4" to="N4_C" begin="0" end="3600" vehsPerHour="1100" type="car"/>
+    <flow id="f_N1_C_to_C_N1" from="N1_C" to="C_N1" begin="0" end="3600" vehsPerHour="1100" type="car"/>
+    <flow id="f_N2_C_to_C_N2" from="N2_C" to="C_N2" begin="0" end="3600" vehsPerHour="1200" type="car"/>
+    <flow id="f_N3_C_to_C_N3" from="N3_C" to="C_N3" begin="0" end="3600" vehsPerHour="1100" type="car"/>
+    <flow id="f_N4_C_to_C_N4" from="N4_C" to="C_N4" begin="0" end="3600" vehsPerHour="1100" type="car"/>
+    
+    <flow id="f_N1_N2_to_N2_N1" from="N1_N2" to="N2_N1" begin="0" end="3600" vehsPerHour="1100" type="car"/>
+    <flow id="f_N1_N4_to_N4_N1" from="N1_N4" to="N4_N1" begin="0" end="3600" vehsPerHour="1100" type="car"/>
+    <flow id="f_N2_N1_to_N1_N2" from="N2_N1" to="N1_N2" begin="0" end="3600" vehsPerHour="1100" type="car"/>
+    <flow id="f_N3_N4_to_N4_N3" from="N3_N4" to="N4_N3" begin="0" end="3600" vehsPerHour="1100" type="car"/>
+    <flow id="f_N4_N1_to_N1_N4" from="N4_N1" to="N1_N4" begin="0" end="3600" vehsPerHour="1100" type="car"/>
+    <flow id="f_N4_N3_to_N3_N4" from="N4_N3" to="N3_N4" begin="0" end="3600" vehsPerHour="1100" type="car"/>
+    
+    <vehicle id="ev_em1" type="emergency" depart="10" departLane="best" departPos="last">
+        <route edges="N1_C C_N1"/>
+    </vehicle>
+
+    <vehicle id="ev_em2" type="emergency" depart="30" departLane="best" departPos="last">
+        <route edges="N2_C C_N2"/>
+    </vehicle>
+
+    <vehicle id="ev_em3" type="emergency" depart="60" departLane="best" departPos="last">
+        <route edges="N3_C C_N2 N2_C"/>
+    </vehicle>
+
+    <vehicle id="ev_em4" type="emergency" depart="120" departLane="best" departPos="last">
+        <route edges="N1_C C_N3 N3_N4"/>
+    </vehicle>
+
+</routes>

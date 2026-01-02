@@ -1,0 +1,4 @@
+det_N
+det_S
+det_E
+det_W

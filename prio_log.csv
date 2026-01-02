@@ -1,0 +1,14 @@
+time,event,priority_vid,affected_vid,edges
+11.0,reserve_created,ev_em1,,N1_C;C_N1
+11.0,slow_down_enforced,ev_em1,,N1_C;C_N1
+182.0,reserve_created,ev_em2,,N2_C;C_N2
+182.0,slow_down_enforced,ev_em2,,N2_C;C_N2
+253.0,reserve_released,ev_em2,,N2_C;C_N2
+254.0,reserve_created,ev_em2,,C_N2
+254.0,slow_down_enforced,ev_em2,,C_N2
+268.0,reserve_released,ev_em2,,C_N2
+336.0,reserve_released,ev_em1,,N1_C;C_N1
+357.0,reserve_created,ev_em1,,C_N1
+357.0,slow_down_enforced,ev_em1,,C_N1
+459.0,reserve_created,ev_em3,,N3_C;C_N2;N2_C
+459.0,slow_down_enforced,ev_em3,,N3_C;C_N2;N2_C

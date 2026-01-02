@@ -1,0 +1,14 @@
+<routes>
+  <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5.0" maxSpeed="13.9"/>
+  <!-- routes using edge ids -->
+  <route id="rN2S" edges="N2C C2S"/>
+  <route id="rS2N" edges="S2C C2N"/>
+  <route id="rE2W" edges="E2C C2W"/>
+  <route id="rW2E" edges="W2C C2E"/>
+
+  <!-- flows: small rate so the example runs fast -->
+  <flow id="fN2S" route="rN2S" begin="0" end="1000" number="20" departSpeed="max"/>
+  <flow id="fS2N" route="rS2N" begin="0" end="1000" number="20" departSpeed="max"/>
+  <flow id="fE2W" route="rE2W" begin="0" end="1000" number="20" departSpeed="max"/>
+  <flow id="fW2E" route="rW2E" begin="0" end="1000" number="20" departSpeed="max"/>
+</routes>

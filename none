@@ -1,0 +1,8 @@
+***Starting server on port 41295 ***
+Loading net-file from 'sumo_example_5j/mini5.net.xml' ... done (2ms).
+Loading done.
+Simulation version 1.18.0 started with time: 0.00.
+Error: tcpip::Socket::recvAndCheck @ recv: peer shutdown
+Quitting (on error).
+DijkstraRouter answered 51038 queries and explored 3.75 edges on average.
+DijkstraRouter spent 0.06s answering queries (0.00ms on average).
